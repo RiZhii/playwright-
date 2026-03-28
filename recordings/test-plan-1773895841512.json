@@ -1,0 +1,524 @@
+{
+  "test_plan": {
+    "project_id": "proj-002",
+    "start_url": "http://localhost:5173/",
+    "total_steps": 39,
+    "steps": [
+      {
+        "id": "step_1",
+        "index": 1,
+        "type": "navigate",
+        "url": "http://localhost:5173/"
+      },
+      {
+        "id": "step_2",
+        "index": 2,
+        "type": "navigate",
+        "url": "http://localhost:5173/"
+      },
+      {
+        "id": "step_3",
+        "index": 3,
+        "type": "assert",
+        "selector": "text=FeaturesFree ToolsLoginSign up",
+        "selectors": [
+          "text=FeaturesFree ToolsLoginSign up",
+          "#root .mobile-menu",
+          ".mobile-menu",
+          "div:nth-of-type(1) > nav > div > div > div:nth-of-type(4)",
+          "div"
+        ],
+        "assert_type": "element_visible",
+        "auto_captured": true,
+        "captured_text": "FeaturesFree ToolsLoginSign up"
+      },
+      {
+        "id": "step_4",
+        "index": 4,
+        "type": "assert",
+        "selector": "#root ._toastContainer_4h6oe_1",
+        "selectors": [
+          "#root ._toastContainer_4h6oe_1",
+          "._toastContainer_4h6oe_1",
+          "div > div:nth-of-type(2)",
+          "div"
+        ],
+        "assert_type": "element_visible",
+        "auto_captured": true,
+        "captured_text": "Modal opened"
+      },
+      {
+        "id": "step_5",
+        "index": 5,
+        "type": "click",
+        "action_text": "I’m Ready",
+        "selector": "text=I’m Ready",
+        "selectors": [
+          "text=I’m Ready",
+          ".home-ban-btn-span",
+          "div > div:nth-of-type(1) > div:nth-of-type(3) > button > a",
+          "a"
+        ]
+      },
+      {
+        "id": "step_6",
+        "index": 6,
+        "type": "navigate",
+        "url": "http://localhost:5173/#qrsection"
+      },
+      {
+        "id": "step_7",
+        "index": 7,
+        "type": "click",
+        "action_text": "Features",
+        "selector": "text=Features",
+        "selectors": [
+          "text=Features",
+          "div > div:nth-of-type(3) > ul > li:nth-of-type(1) > p",
+          "p"
+        ]
+      },
+      {
+        "id": "step_8",
+        "index": 8,
+        "type": "navigate",
+        "url": "http://localhost:5173/feature"
+      },
+      {
+        "id": "step_9",
+        "index": 9,
+        "type": "click",
+        "action_text": "Login",
+        "selector": "button[type=\"submit\"]",
+        "selectors": [
+          "button[type=\"submit\"]",
+          "text=Login",
+          ".nav-login-btn",
+          "div > div:nth-of-type(3) > ul > li:nth-of-type(3) > button",
+          "button"
+        ]
+      },
+      {
+        "id": "step_10",
+        "index": 10,
+        "type": "assert",
+        "selector": "#root .authModelOverlay",
+        "selectors": [
+          "#root .authModelOverlay",
+          ".authModelOverlay",
+          "div > div:nth-of-type(1) > div:nth-of-type(1)",
+          "div"
+        ],
+        "assert_type": "element_visible",
+        "auto_captured": true,
+        "captured_text": "Log in\nIf you don't have an account, then\nSign-up\nContinue with Google\nOR\nEmail\nPassword\nForgot pass"
+      },
+      {
+        "id": "step_11",
+        "index": 11,
+        "type": "click",
+        "action_text": "Login",
+        "selector": "button[type=\"submit\"]",
+        "selectors": [
+          "button[type=\"submit\"]",
+          "text=Login",
+          "div > div > form > div:nth-of-type(4) > button:nth-of-type(2)",
+          "button"
+        ]
+      },
+      {
+        "id": "step_12",
+        "index": 12,
+        "type": "assert",
+        "selector": "#root div",
+        "selectors": [
+          "#root div",
+          "#root ._toast_4h6oe_1._warning_4h6oe_83",
+          "._toast_4h6oe_1._warning_4h6oe_83",
+          "._toast_4h6oe_1",
+          "div > div:nth-of-type(2) > div:nth-of-type(1)",
+          "div"
+        ],
+        "assert_type": "element_visible",
+        "auto_captured": true,
+        "captured_text": "Warning\n\nEmail is required !"
+      },
+      {
+        "id": "step_13",
+        "index": 13,
+        "type": "assert",
+        "selector": "#root div",
+        "selectors": [
+          "#root div",
+          "#root ._toast_4h6oe_1._warning_4h6oe_83",
+          "._toast_4h6oe_1._warning_4h6oe_83",
+          "._toast_4h6oe_1",
+          "div > div:nth-of-type(2) > div:nth-of-type(1)",
+          "div"
+        ],
+        "assert_type": "text_contains",
+        "expected": "Warning\n\nEmail is required !",
+        "auto_captured": true
+      },
+      {
+        "id": "step_14",
+        "index": 14,
+        "type": "assert",
+        "selector": "#root div",
+        "selectors": [
+          "#root div",
+          "#root ._toast_4h6oe_1._warning_4h6oe_83",
+          "._toast_4h6oe_1._warning_4h6oe_83",
+          "._toast_4h6oe_1",
+          "div > div:nth-of-type(2) > div:nth-of-type(2)",
+          "div"
+        ],
+        "assert_type": "element_visible",
+        "auto_captured": true,
+        "captured_text": "Warning\n\nPassword is required !"
+      },
+      {
+        "id": "step_15",
+        "index": 15,
+        "type": "assert",
+        "selector": "#root div",
+        "selectors": [
+          "#root div",
+          "#root ._toast_4h6oe_1._warning_4h6oe_83",
+          "._toast_4h6oe_1._warning_4h6oe_83",
+          "._toast_4h6oe_1",
+          "div > div:nth-of-type(2) > div:nth-of-type(2)",
+          "div"
+        ],
+        "assert_type": "text_contains",
+        "expected": "Warning\n\nPassword is required !",
+        "auto_captured": true
+      },
+      {
+        "id": "step_16",
+        "index": 16,
+        "type": "fill",
+        "value": "shanmugapriya.s@risolutortechnologies.com",
+        "selector": "[name=\"email\"]",
+        "selectors": [
+          "[name=\"email\"]",
+          "[placeholder=\"Enter your email\"]",
+          "input[type=\"email\"]",
+          "div > div > form > div:nth-of-type(1) > input",
+          "input"
+        ]
+      },
+      {
+        "id": "step_17",
+        "index": 17,
+        "type": "fill",
+        "value": "12345678",
+        "selector": "[name=\"password\"]",
+        "selectors": [
+          "[name=\"password\"]",
+          "[placeholder=\"Enter your password\"]",
+          "input[type=\"password\"]",
+          "div > form > div:nth-of-type(2) > div > input",
+          "input"
+        ]
+      },
+      {
+        "id": "step_18",
+        "index": 18,
+        "type": "click",
+        "action_text": "Login",
+        "selector": "button[type=\"submit\"]",
+        "selectors": [
+          "button[type=\"submit\"]",
+          "text=Login",
+          "div > div > form > div:nth-of-type(4) > button:nth-of-type(2)",
+          "button"
+        ]
+      },
+      {
+        "id": "step_19",
+        "index": 19,
+        "type": "assert",
+        "selector": "#root div",
+        "selectors": [
+          "#root div",
+          "#root ._toast_4h6oe_1._success_4h6oe_63",
+          "._toast_4h6oe_1._success_4h6oe_63",
+          "._toast_4h6oe_1",
+          "div > div:nth-of-type(2) > div",
+          "div"
+        ],
+        "assert_type": "element_visible",
+        "auto_captured": true,
+        "captured_text": "Success\n\nLogged In Successfully!"
+      },
+      {
+        "id": "step_20",
+        "index": 20,
+        "type": "assert",
+        "selector": "#root div",
+        "selectors": [
+          "#root div",
+          "#root ._toast_4h6oe_1._success_4h6oe_63",
+          "._toast_4h6oe_1._success_4h6oe_63",
+          "._toast_4h6oe_1",
+          "div > div:nth-of-type(2) > div",
+          "div"
+        ],
+        "assert_type": "text_contains",
+        "expected": "Success\n\nLogged In Successfully!",
+        "auto_captured": true
+      },
+      {
+        "id": "step_21",
+        "index": 21,
+        "type": "navigate",
+        "url": "http://localhost:5173/app/mylinks"
+      },
+      {
+        "id": "step_22",
+        "index": 22,
+        "type": "click",
+        "action_text": "Create Links",
+        "selector": "button[type=\"submit\"]",
+        "selectors": [
+          "button[type=\"submit\"]",
+          "text=Create Links",
+          "._tbCreateNew_xe952_241",
+          "div:nth-of-type(1) > div > div:nth-of-type(3) > div > button",
+          "button"
+        ]
+      },
+      {
+        "id": "step_23",
+        "index": 23,
+        "type": "assert",
+        "selector": "text=Generate Custom Extension for the link",
+        "selectors": [
+          "text=Generate Custom Extension for the link",
+          "._CNhelperText_1oymd_285",
+          "div > div:nth-of-type(1) > div:nth-of-type(3) > div > p",
+          "p"
+        ],
+        "assert_type": "element_visible",
+        "auto_captured": true,
+        "captured_text": "Generate Custom Extension for the link"
+      },
+      {
+        "id": "step_24",
+        "index": 24,
+        "type": "assert",
+        "selector": "text=Generate Custom Extension for the link",
+        "selectors": [
+          "text=Generate Custom Extension for the link",
+          "._CNhelperText_1oymd_285",
+          "div > div:nth-of-type(1) > div:nth-of-type(3) > div > p",
+          "p"
+        ],
+        "assert_type": "text_contains",
+        "expected": "Generate Custom Extension for the link",
+        "auto_captured": true
+      },
+      {
+        "id": "step_25",
+        "index": 25,
+        "type": "navigate",
+        "url": "http://localhost:5173/app/mylinks/createlinks"
+      },
+      {
+        "id": "step_26",
+        "index": 26,
+        "type": "fill",
+        "value": "https://www.figma.com/design/I4ufHszYPIbmcmFK0ZuedW/Tyns?node-id=2260-11626&t=moOTU2FPFynI09E5-0",
+        "selector": "input[type=\"text\"]",
+        "selectors": [
+          "input[type=\"text\"]",
+          "._CNinput_1oymd_115",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div > div > input",
+          "input"
+        ]
+      },
+      {
+        "id": "step_27",
+        "index": 27,
+        "type": "click",
+        "action_text": "Validate",
+        "selector": "text=Validate",
+        "selectors": [
+          "text=Validate",
+          "._CNvalidatebutton_1oymd_313._pending_1oymd_349",
+          "._CNvalidatebutton_1oymd_313",
+          "div:nth-of-type(1) > div:nth-of-type(1) > div > div > div",
+          "div"
+        ]
+      },
+      {
+        "id": "step_28",
+        "index": 28,
+        "type": "assert",
+        "selector": "#root div",
+        "selectors": [
+          "#root div",
+          "#root ._toast_4h6oe_1._success_4h6oe_63",
+          "._toast_4h6oe_1._success_4h6oe_63",
+          "._toast_4h6oe_1",
+          "div > div > div",
+          "div"
+        ],
+        "assert_type": "element_visible",
+        "auto_captured": true,
+        "captured_text": "Success\n\nLink validated successfully"
+      },
+      {
+        "id": "step_29",
+        "index": 29,
+        "type": "assert",
+        "selector": "#root div",
+        "selectors": [
+          "#root div",
+          "#root ._toast_4h6oe_1._success_4h6oe_63",
+          "._toast_4h6oe_1._success_4h6oe_63",
+          "._toast_4h6oe_1",
+          "div > div > div",
+          "div"
+        ],
+        "assert_type": "text_contains",
+        "expected": "Success\n\nLink validated successfully",
+        "auto_captured": true
+      },
+      {
+        "id": "step_30",
+        "index": 30,
+        "type": "click",
+        "action_text": "Select a campaign",
+        "selector": "text=Select a campaign",
+        "selectors": [
+          "text=Select a campaign",
+          "._CNinput_1oymd_115",
+          "div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div > div",
+          "div"
+        ]
+      },
+      {
+        "id": "step_31",
+        "index": 31,
+        "type": "click",
+        "action_text": "NEWONE",
+        "selector": "text=NEWONE",
+        "selectors": [
+          "text=NEWONE",
+          "div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4)",
+          "div"
+        ]
+      },
+      {
+        "id": "step_32",
+        "index": 32,
+        "type": "fill",
+        "value": "2026-03-25",
+        "selector": "input[type=\"date\"]",
+        "selectors": [
+          "input[type=\"date\"]",
+          "._CNinput_1oymd_115",
+          "div > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(3) > input",
+          "input"
+        ]
+      },
+      {
+        "id": "step_33",
+        "index": 33,
+        "type": "fill",
+        "value": "testdrive125",
+        "selector": "input[type=\"text\"]",
+        "selectors": [
+          "input[type=\"text\"]",
+          "._CNinput_1oymd_115",
+          "div > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(3) > input",
+          "input"
+        ]
+      },
+      {
+        "id": "step_34",
+        "index": 34,
+        "type": "fill",
+        "value": "on",
+        "selector": "#qrCode",
+        "selectors": [
+          "#qrCode",
+          "input[type=\"checkbox\"]",
+          "._CNcheckboxInput_1oymd_197",
+          "div:nth-of-type(1) > div:nth-of-type(5) > div > div > input",
+          "input"
+        ]
+      },
+      {
+        "id": "step_35",
+        "index": 35,
+        "type": "click",
+        "action_text": "Frames",
+        "selector": "text=Frames",
+        "selectors": [
+          "text=Frames",
+          "._CNoptionHeader_1oymd_551",
+          "div:nth-of-type(1) > div:nth-of-type(6) > div:nth-of-type(2) > div:nth-of-type(4) > div",
+          "div"
+        ]
+      },
+      {
+        "id": "step_36",
+        "index": 36,
+        "type": "click",
+        "action_text": "Create",
+        "selector": "button[type=\"submit\"]",
+        "selectors": [
+          "button[type=\"submit\"]",
+          "text=Create",
+          "#root ._CNcreateButton_1oymd_519",
+          "._CNcreateButton_1oymd_519",
+          "div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > button:nth-of-type(2)",
+          "button"
+        ]
+      },
+      {
+        "id": "step_37",
+        "index": 37,
+        "type": "assert",
+        "selector": "#root div",
+        "selectors": [
+          "#root div",
+          "#root ._toast_4h6oe_1._success_4h6oe_63",
+          "._toast_4h6oe_1._success_4h6oe_63",
+          "._toast_4h6oe_1",
+          "div > div > div",
+          "div"
+        ],
+        "assert_type": "element_visible",
+        "auto_captured": true,
+        "captured_text": "Success\n\nLink created successfully"
+      },
+      {
+        "id": "step_38",
+        "index": 38,
+        "type": "assert",
+        "selector": "#root div",
+        "selectors": [
+          "#root div",
+          "#root ._toast_4h6oe_1._success_4h6oe_63",
+          "._toast_4h6oe_1._success_4h6oe_63",
+          "._toast_4h6oe_1",
+          "div > div > div",
+          "div"
+        ],
+        "assert_type": "text_contains",
+        "expected": "Success\n\nLink created successfully",
+        "auto_captured": true
+      },
+      {
+        "id": "step_39",
+        "index": 39,
+        "type": "navigate",
+        "url": "http://localhost:5173/app/mylinks"
+      }
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "plan_file": "recordings/test-plan-1773895841512.json",
+  "ran_at": "2026-03-19T05:28:35.549Z",
+  "total": 38,
+  "passed": 19,
+  "failed": 19,
+  "pass_rate": 50,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "step_type": "navigate",
+      "status": "passed",
+      "duration_ms": 3052
+    },
+    {
+      "step_id": "step_3",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 1
+    },
+    {
+      "step_id": "step_4",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 1
+    },
+    {
+      "step_id": "step_5",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 979
+    },
+    {
+      "step_id": "step_6",
+      "step_type": "navigate",
+      "status": "passed",
+      "duration_ms": 819
+    },
+    {
+      "step_id": "step_7",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 948
+    },
+    {
+      "step_id": "step_8",
+      "step_type": "navigate",
+      "status": "passed",
+      "duration_ms": 819
+    },
+    {
+      "step_id": "step_9",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 2131
+    },
+    {
+      "step_id": "step_10",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 424
+    },
+    {
+      "step_id": "step_11",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 2129
+    },
+    {
+      "step_id": "step_12",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 435
+    },
+    {
+      "step_id": "step_13",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 433
+    },
+    {
+      "step_id": "step_14",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 437
+    },
+    {
+      "step_id": "step_15",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 442
+    },
+    {
+      "step_id": "step_16",
+      "step_type": "fill",
+      "status": "passed",
+      "duration_ms": 935
+    },
+    {
+      "step_id": "step_17",
+      "step_type": "fill",
+      "status": "passed",
+      "duration_ms": 932
+    },
+    {
+      "step_id": "step_18",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 933
+    },
+    {
+      "step_id": "step_19",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 430
+    },
+    {
+      "step_id": "step_20",
+      "step_type": "assert",
+      "status": "failed",
+      "error": "Text not found: \"Success Logged In Successfully!\"",
+      "duration_ms": 27
+    },
+    {
+      "step_id": "step_21",
+      "step_type": "navigate",
+      "status": "passed",
+      "duration_ms": 1899
+    },
+    {
+      "step_id": "step_22",
+      "step_type": "click",
+      "status": "failed",
+      "error": "locator.scrollIntoViewIfNeeded: Target page, context or browser has been closed",
+      "duration_ms": 1198
+    },
+    {
+      "step_id": "step_23",
+      "step_type": "assert",
+      "status": "failed",
+      "error": "locator.waitFor: Target page, context or browser has been closed",
+      "duration_ms": 4
+    },
+    {
+      "step_id": "step_24",
+      "step_type": "assert",
+      "status": "failed",
+      "error": "Text not found: \"Generate Custom Extension for the link\"",
+      "duration_ms": 5
+    },
+    {
+      "step_id": "step_25",
+      "step_type": "navigate",
+      "status": "failed",
+      "error": "page.goto: Target page, context or browser has been closed",
+      "duration_ms": 1
+    },
+    {
+      "step_id": "step_26",
+      "step_type": "fill",
+      "status": "failed",
+      "error": "locator.scrollIntoViewIfNeeded: Target page, context or browser has been closed",
+      "duration_ms": 2
+    },
+    {
+      "step_id": "step_27",
+      "step_type": "click",
+      "status": "failed",
+      "error": "locator.scrollIntoViewIfNeeded: Target page, context or browser has been closed",
+      "duration_ms": 1
+    },
+    {
+      "step_id": "step_28",
+      "step_type": "assert",
+      "status": "failed",
+      "error": "locator.waitFor: Target page, context or browser has been closed",
+      "duration_ms": 3
+    },
+    {
+      "step_id": "step_29",
+      "step_type": "assert",
+      "status": "failed",
+      "error": "Text not found: \"Success Link validated successfully\"",
+      "duration_ms": 5
+    },
+    {
+      "step_id": "step_30",
+      "step_type": "click",
+      "status": "failed",
+      "error": "locator.scrollIntoViewIfNeeded: Target page, context or browser has been closed",
+      "duration_ms": 3
+    },
+    {
+      "step_id": "step_31",
+      "step_type": "click",
+      "status": "failed",
+      "error": "locator.scrollIntoViewIfNeeded: Target page, context or browser has been closed",
+      "duration_ms": 2
+    },
+    {
+      "step_id": "step_32",
+      "step_type": "fill",
+      "status": "failed",
+      "error": "locator.scrollIntoViewIfNeeded: Target page, context or browser has been closed",
+      "duration_ms": 2
+    },
+    {
+      "step_id": "step_33",
+      "step_type": "fill",
+      "status": "failed",
+      "error": "locator.scrollIntoViewIfNeeded: Target page, context or browser has been closed",
+      "duration_ms": 3
+    },
+    {
+      "step_id": "step_34",
+      "step_type": "fill",
+      "status": "failed",
+      "error": "locator.scrollIntoViewIfNeeded: Target page, context or browser has been closed",
+      "duration_ms": 4
+    },
+    {
+      "step_id": "step_35",
+      "step_type": "click",
+      "status": "failed",
+      "error": "locator.scrollIntoViewIfNeeded: Target page, context or browser has been closed",
+      "duration_ms": 1
+    },
+    {
+      "step_id": "step_36",
+      "step_type": "click",
+      "status": "failed",
+      "error": "locator.scrollIntoViewIfNeeded: Target page, context or browser has been closed",
+      "duration_ms": 2
+    },
+    {
+      "step_id": "step_37",
+      "step_type": "assert",
+      "status": "failed",
+      "error": "locator.waitFor: Target page, context or browser has been closed",
+      "duration_ms": 1
+    },
+    {
+      "step_id": "step_38",
+      "step_type": "assert",
+      "status": "failed",
+      "error": "Text not found: \"Success Link created successfully\"",
+      "duration_ms": 4
+    },
+    {
+      "step_id": "step_39",
+      "step_type": "navigate",
+      "status": "failed",
+      "error": "page.goto: Target page, context or browser has been closed",
+      "duration_ms": 1
+    }
+  ]
+}

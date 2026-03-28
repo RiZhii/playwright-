@@ -1,0 +1,242 @@
+{
+  "plan_file": "recordings/test-plan-1773895841512.json",
+  "ran_at": "2026-03-19T05:19:41.254Z",
+  "total": 38,
+  "passed": 34,
+  "failed": 4,
+  "pass_rate": 89,
+  "steps": [
+    {
+      "step_id": "step_1",
+      "step_type": "navigate",
+      "status": "passed",
+      "duration_ms": 2926
+    },
+    {
+      "step_id": "step_3",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 2
+    },
+    {
+      "step_id": "step_4",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 1
+    },
+    {
+      "step_id": "step_5",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 1014
+    },
+    {
+      "step_id": "step_6",
+      "step_type": "navigate",
+      "status": "passed",
+      "duration_ms": 816
+    },
+    {
+      "step_id": "step_7",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 1002
+    },
+    {
+      "step_id": "step_8",
+      "step_type": "navigate",
+      "status": "passed",
+      "duration_ms": 815
+    },
+    {
+      "step_id": "step_9",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 2134
+    },
+    {
+      "step_id": "step_10",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 422
+    },
+    {
+      "step_id": "step_11",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 2179
+    },
+    {
+      "step_id": "step_12",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 433
+    },
+    {
+      "step_id": "step_13",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 447
+    },
+    {
+      "step_id": "step_14",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 433
+    },
+    {
+      "step_id": "step_15",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 451
+    },
+    {
+      "step_id": "step_16",
+      "step_type": "fill",
+      "status": "passed",
+      "duration_ms": 982
+    },
+    {
+      "step_id": "step_17",
+      "step_type": "fill",
+      "status": "passed",
+      "duration_ms": 969
+    },
+    {
+      "step_id": "step_18",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 982
+    },
+    {
+      "step_id": "step_19",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 430
+    },
+    {
+      "step_id": "step_20",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 452
+    },
+    {
+      "step_id": "step_21",
+      "step_type": "navigate",
+      "status": "passed",
+      "duration_ms": 803
+    },
+    {
+      "step_id": "step_22",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 2873
+    },
+    {
+      "step_id": "step_23",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 414
+    },
+    {
+      "step_id": "step_24",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 430
+    },
+    {
+      "step_id": "step_25",
+      "step_type": "navigate",
+      "status": "passed",
+      "duration_ms": 814
+    },
+    {
+      "step_id": "step_26",
+      "step_type": "fill",
+      "status": "passed",
+      "duration_ms": 949
+    },
+    {
+      "step_id": "step_27",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 903
+    },
+    {
+      "step_id": "step_28",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 432
+    },
+    {
+      "step_id": "step_29",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 452
+    },
+    {
+      "step_id": "step_30",
+      "step_type": "click",
+      "status": "passed",
+      "duration_ms": 968
+    },
+    {
+      "step_id": "step_31",
+      "step_type": "click",
+      "status": "failed",
+      "error": "locator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('text=NEWONE').first()\u001b[22m\n",
+      "duration_ms": 40027
+    },
+    {
+      "step_id": "step_32",
+      "step_type": "fill",
+      "status": "passed",
+      "duration_ms": 900
+    },
+    {
+      "step_id": "step_33",
+      "step_type": "fill",
+      "status": "passed",
+      "duration_ms": 878
+    },
+    {
+      "step_id": "step_34",
+      "step_type": "fill",
+      "status": "failed",
+      "error": "locator.check: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#qrCode').first()\u001b[22m\n\u001b[2m    - locator resolved to <input id=\"qrCode\" type=\"checkbox\" class=\"_CNcheckboxInput_1oymd_197\"/>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    19 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "duration_ms": 10053
+    },
+    {
+      "step_id": "step_35",
+      "step_type": "click",
+      "status": "failed",
+      "error": "locator.scrollIntoViewIfNeeded: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('._CNoptionHeader_1oymd_551').first()\u001b[22m\n",
+      "duration_ms": 45048
+    },
+    {
+      "step_id": "step_36",
+      "step_type": "click",
+      "status": "failed",
+      "error": "locator.click: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#root ._CNcreateButton_1oymd_519').first()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled class=\"_CNcreateButton_1oymd_519\">Create</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    19 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n",
+      "duration_ms": 10046
+    },
+    {
+      "step_id": "step_37",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 418
+    },
+    {
+      "step_id": "step_38",
+      "step_type": "assert",
+      "status": "passed",
+      "duration_ms": 434
+    },
+    {
+      "step_id": "step_39",
+      "step_type": "navigate",
+      "status": "passed",
+      "duration_ms": 816
+    }
+  ]
+}

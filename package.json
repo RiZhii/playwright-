@@ -1,0 +1,16 @@
+{
+  "name": "test-automation",
+  "version": "1.0.0",
+  "description": "Playwright test runner — executes recorded JSON test plans",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "run": "node cli.js"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.42.0"
+  },
+  "devDependencies": {}
+}
